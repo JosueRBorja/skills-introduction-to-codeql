@@ -1,5 +1,9 @@
 # Introduction to CodeQL
 
+`github-skills` · `codeql` · `static-analysis`
+
+> La práctica se centra en leer los avisos del análisis y documentar las correcciones verificadas.
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey JosueRBorja!
